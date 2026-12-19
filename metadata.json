@@ -1,0 +1,6 @@
+{
+  "name": "CIAL EMMS — Employee Medical Examination Management System",
+  "description": "Enterprise HR, Administration & Medical portal to manage employees, empaneled hospitals, year-wise hospital empanelments, examination requests, scheduling, referral letters, confidential medical reports, registers, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
